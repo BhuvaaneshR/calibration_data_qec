@@ -1,0 +1,6376 @@
+{
+ "profile_id": "sherbrooke_v1",
+ "version": "1.0.0",
+ "status": "whole-chip profile; idle channel disabled",
+ "snapshot": {
+  "snapshot_id": "sherbrooke_0_47_0",
+  "backend": "ibm_sherbrooke",
+  "calibration_utc": "2025-02-26T19:43:10Z",
+  "retrieval_utc": "2026-12-17T18:51:10Z",
+  "source_files": "props_sherbrooke__sherbrooke_0_47_0.json; conf_sherbrooke__sherbrooke_0_47_0.json",
+  "provenance": "archived public snapshot; values are provider reported or derived using the documented transformations and modeling assumptions (see README field table and assumptions A1-A6); none synthetic"
+ },
+ "units": {
+  "time": "ns",
+  "error": "fraction 0..1"
+ },
+ "channels": {
+  "readout": "enabled",
+  "gate_depolarizing": "enabled",
+  "idle_relaxation": "DISABLED: needs circuit delay durations (plan p.5-6)"
+ },
+ "assumptions": [
+  "A1: IBM gate_error is treated as the average gate infidelity r, so depolarizing param = r*d/(d-1). IBM docs describe gate error as randomized-benchmarking based (qpu-information page).",
+  "A2: Gate errors are gate-level effective errors; no extra relaxation channel is added on top of gates (plan p.6).",
+  "A3: Readout is directional (a=P(1|0), b=P(0|1)); no equal-error assumption is made.",
+  "A4: ECR gates with error 1.0 give a depolarizing parameter of 4/3, above Aer's limit of 16/15, so Qiskit Aer cannot use them: they are marked usable=false and have no parameter. They must be avoided in the layout.",
+  "A5: Readout-flagged qubits (error > 0.2) are kept with flagged=true, not removed.",
+  "A6: Pair keys keep IBM's qubit order; IBM docs do not define control/target for ECR. (Single snapshot: no drift or time-trend information.)"
+ ],
+ "qubits": {
+  "0": {
+   "readout": {
+    "p_meas1_given_prep0": 0.01611328125,
+    "p_meas0_given_prep1": 0.00634765625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.98388671875,
+      0.01611328125
+     ],
+     [
+      0.00634765625,
+      0.99365234375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 381568.5857300125,
+   "T2_ns": 131704.42930164933,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00028775142091170115,
+     "depolarizing_param": 0.0005755028418234023,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00028775142091170115,
+     "depolarizing_param": 0.0005755028418234023,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00028775142091170115,
+     "depolarizing_param": 0.0005755028418234023,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "1": {
+   "readout": {
+    "p_meas1_given_prep0": 0.03125,
+    "p_meas0_given_prep1": 0.017578125,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.96875,
+      0.03125
+     ],
+     [
+      0.017578125,
+      0.982421875
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 233790.8986939142,
+   "T2_ns": 251004.98025618936,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00020148864859246516,
+     "depolarizing_param": 0.0004029772971849303,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00020148864859246516,
+     "depolarizing_param": 0.0004029772971849303,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00020148864859246516,
+     "depolarizing_param": 0.0004029772971849303,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "2": {
+   "readout": {
+    "p_meas1_given_prep0": 0.029296875,
+    "p_meas0_given_prep1": 0.013671875,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.970703125,
+      0.029296875
+     ],
+     [
+      0.013671875,
+      0.986328125
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 270388.1323931016,
+   "T2_ns": 230332.27118877796,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0003802746030428943,
+     "depolarizing_param": 0.0007605492060857886,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0003802746030428943,
+     "depolarizing_param": 0.0007605492060857886,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0003802746030428943,
+     "depolarizing_param": 0.0007605492060857886,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "3": {
+   "readout": {
+    "p_meas1_given_prep0": 0.013671875,
+    "p_meas0_given_prep1": 0.01025390625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.986328125,
+      0.013671875
+     ],
+     [
+      0.01025390625,
+      0.98974609375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 328774.9027990541,
+   "T2_ns": 333428.4407853007,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.000577035572185192,
+     "depolarizing_param": 0.001154071144370384,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.000577035572185192,
+     "depolarizing_param": 0.001154071144370384,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.000577035572185192,
+     "depolarizing_param": 0.001154071144370384,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "4": {
+   "readout": {
+    "p_meas1_given_prep0": 0.02392578125,
+    "p_meas0_given_prep1": 0.017578125,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.97607421875,
+      0.02392578125
+     ],
+     [
+      0.017578125,
+      0.982421875
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 291747.889583648,
+   "T2_ns": 192444.84206910216,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0001801879540686471,
+     "depolarizing_param": 0.0003603759081372942,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0001801879540686471,
+     "depolarizing_param": 0.0003603759081372942,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0001801879540686471,
+     "depolarizing_param": 0.0003603759081372942,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "5": {
+   "readout": {
+    "p_meas1_given_prep0": 0.068359375,
+    "p_meas0_given_prep1": 0.052734375,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.931640625,
+      0.068359375
+     ],
+     [
+      0.052734375,
+      0.947265625
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 172759.0999142579,
+   "T2_ns": 78918.98308667757,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0008688729537230527,
+     "depolarizing_param": 0.0017377459074461054,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0008688729537230527,
+     "depolarizing_param": 0.0017377459074461054,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0008688729537230527,
+     "depolarizing_param": 0.0017377459074461054,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "6": {
+   "readout": {
+    "p_meas1_given_prep0": 0.50439453125,
+    "p_meas0_given_prep1": 0.01025390625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.49560546875,
+      0.50439453125
+     ],
+     [
+      0.01025390625,
+      0.98974609375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": true
+   },
+   "T1_ns": 237403.4965179542,
+   "T2_ns": 44441.46850625187,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0008037324209928146,
+     "depolarizing_param": 0.0016074648419856293,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0008037324209928146,
+     "depolarizing_param": 0.0016074648419856293,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0008037324209928146,
+     "depolarizing_param": 0.0016074648419856293,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "7": {
+   "readout": {
+    "p_meas1_given_prep0": 0.06787109375,
+    "p_meas0_given_prep1": 0.03173828125,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.93212890625,
+      0.06787109375
+     ],
+     [
+      0.03173828125,
+      0.96826171875
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 230522.19090722952,
+   "T2_ns": 18177.31355943345,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00037710738306666146,
+     "depolarizing_param": 0.0007542147661333229,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00037710738306666146,
+     "depolarizing_param": 0.0007542147661333229,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00037710738306666146,
+     "depolarizing_param": 0.0007542147661333229,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "8": {
+   "readout": {
+    "p_meas1_given_prep0": 0.0966796875,
+    "p_meas0_given_prep1": 0.07958984375,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.9033203125,
+      0.0966796875
+     ],
+     [
+      0.07958984375,
+      0.92041015625
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 394165.10585714877,
+   "T2_ns": 17282.471331162924,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0005850872553505538,
+     "depolarizing_param": 0.0011701745107011077,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0005850872553505538,
+     "depolarizing_param": 0.0011701745107011077,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0005850872553505538,
+     "depolarizing_param": 0.0011701745107011077,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "9": {
+   "readout": {
+    "p_meas1_given_prep0": 0.30712890625,
+    "p_meas0_given_prep1": 0.01416015625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.69287109375,
+      0.30712890625
+     ],
+     [
+      0.01416015625,
+      0.98583984375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 291846.55218305363,
+   "T2_ns": 56346.802819290395,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00026195042725953553,
+     "depolarizing_param": 0.0005239008545190711,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00026195042725953553,
+     "depolarizing_param": 0.0005239008545190711,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00026195042725953553,
+     "depolarizing_param": 0.0005239008545190711,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "10": {
+   "readout": {
+    "p_meas1_given_prep0": 0.00341796875,
+    "p_meas0_given_prep1": 0.05126953125,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.99658203125,
+      0.00341796875
+     ],
+     [
+      0.05126953125,
+      0.94873046875
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 280850.9414492126,
+   "T2_ns": 185151.6148209872,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0002708651166552287,
+     "depolarizing_param": 0.0005417302333104574,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0002708651166552287,
+     "depolarizing_param": 0.0005417302333104574,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0002708651166552287,
+     "depolarizing_param": 0.0005417302333104574,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "11": {
+   "readout": {
+    "p_meas1_given_prep0": 0.01318359375,
+    "p_meas0_given_prep1": 0.01171875,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.98681640625,
+      0.01318359375
+     ],
+     [
+      0.01171875,
+      0.98828125
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 413423.96616068645,
+   "T2_ns": 96118.05358941345,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00015660387218138484,
+     "depolarizing_param": 0.0003132077443627697,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00015660387218138484,
+     "depolarizing_param": 0.0003132077443627697,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00015660387218138484,
+     "depolarizing_param": 0.0003132077443627697,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "12": {
+   "readout": {
+    "p_meas1_given_prep0": 0.126953125,
+    "p_meas0_given_prep1": 0.0205078125,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.873046875,
+      0.126953125
+     ],
+     [
+      0.0205078125,
+      0.9794921875
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 418984.29111900425,
+   "T2_ns": 259816.78586708603,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0004322837303435384,
+     "depolarizing_param": 0.0008645674606870768,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0004322837303435384,
+     "depolarizing_param": 0.0008645674606870768,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0004322837303435384,
+     "depolarizing_param": 0.0008645674606870768,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "13": {
+   "readout": {
+    "p_meas1_given_prep0": 0.25,
+    "p_meas0_given_prep1": 0.00390625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.75,
+      0.25
+     ],
+     [
+      0.00390625,
+      0.99609375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 463605.5467163752,
+   "T2_ns": 299917.4290100251,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.002009747312440877,
+     "depolarizing_param": 0.004019494624881754,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.002009747312440877,
+     "depolarizing_param": 0.004019494624881754,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.002009747312440877,
+     "depolarizing_param": 0.004019494624881754,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "14": {
+   "readout": {
+    "p_meas1_given_prep0": 0.0478515625,
+    "p_meas0_given_prep1": 0.03759765625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.9521484375,
+      0.0478515625
+     ],
+     [
+      0.03759765625,
+      0.96240234375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 262624.08162006736,
+   "T2_ns": 81342.98447117432,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0002962788794068202,
+     "depolarizing_param": 0.0005925577588136404,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0002962788794068202,
+     "depolarizing_param": 0.0005925577588136404,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0002962788794068202,
+     "depolarizing_param": 0.0005925577588136404,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "15": {
+   "readout": {
+    "p_meas1_given_prep0": 0.11962890625,
+    "p_meas0_given_prep1": 0.0546875,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.88037109375,
+      0.11962890625
+     ],
+     [
+      0.0546875,
+      0.9453125
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 473318.69211202295,
+   "T2_ns": 126980.98049260926,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00035573329426550915,
+     "depolarizing_param": 0.0007114665885310183,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00035573329426550915,
+     "depolarizing_param": 0.0007114665885310183,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00035573329426550915,
+     "depolarizing_param": 0.0007114665885310183,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "16": {
+   "readout": {
+    "p_meas1_given_prep0": 0.1201171875,
+    "p_meas0_given_prep1": 0.08447265625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.8798828125,
+      0.1201171875
+     ],
+     [
+      0.08447265625,
+      0.91552734375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 283422.5771031612,
+   "T2_ns": 15498.796578521109,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0012152168296067788,
+     "depolarizing_param": 0.0024304336592135575,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0012152168296067788,
+     "depolarizing_param": 0.0024304336592135575,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0012152168296067788,
+     "depolarizing_param": 0.0024304336592135575,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "17": {
+   "readout": {
+    "p_meas1_given_prep0": 0.017578125,
+    "p_meas0_given_prep1": 0.01611328125,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.982421875,
+      0.017578125
+     ],
+     [
+      0.01611328125,
+      0.98388671875
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 438357.1999140878,
+   "T2_ns": 18737.652324842995,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00013134236170327825,
+     "depolarizing_param": 0.0002626847234065565,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00013134236170327825,
+     "depolarizing_param": 0.0002626847234065565,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00013134236170327825,
+     "depolarizing_param": 0.0002626847234065565,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "18": {
+   "readout": {
+    "p_meas1_given_prep0": 0.07763671875,
+    "p_meas0_given_prep1": 0.03125,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.92236328125,
+      0.07763671875
+     ],
+     [
+      0.03125,
+      0.96875
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 452325.09392377513,
+   "T2_ns": 21509.071792367442,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0005236219400574607,
+     "depolarizing_param": 0.0010472438801149215,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0005236219400574607,
+     "depolarizing_param": 0.0010472438801149215,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0005236219400574607,
+     "depolarizing_param": 0.0010472438801149215,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "19": {
+   "readout": {
+    "p_meas1_given_prep0": 0.04443359375,
+    "p_meas0_given_prep1": 0.02978515625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.95556640625,
+      0.04443359375
+     ],
+     [
+      0.02978515625,
+      0.97021484375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 514893.4474539833,
+   "T2_ns": 139371.61451797604,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00018096211816853987,
+     "depolarizing_param": 0.00036192423633707975,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00018096211816853987,
+     "depolarizing_param": 0.00036192423633707975,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00018096211816853987,
+     "depolarizing_param": 0.00036192423633707975,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "20": {
+   "readout": {
+    "p_meas1_given_prep0": 0.0361328125,
+    "p_meas0_given_prep1": 0.0419921875,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.9638671875,
+      0.0361328125
+     ],
+     [
+      0.0419921875,
+      0.9580078125
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 324074.70321102877,
+   "T2_ns": 77371.02394967002,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00023596188809140386,
+     "depolarizing_param": 0.0004719237761828077,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00023596188809140386,
+     "depolarizing_param": 0.0004719237761828077,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00023596188809140386,
+     "depolarizing_param": 0.0004719237761828077,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "21": {
+   "readout": {
+    "p_meas1_given_prep0": 0.02001953125,
+    "p_meas0_given_prep1": 0.0263671875,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.97998046875,
+      0.02001953125
+     ],
+     [
+      0.0263671875,
+      0.9736328125
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 339125.3964361067,
+   "T2_ns": 25815.95576911751,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0003105421132713909,
+     "depolarizing_param": 0.0006210842265427818,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0003105421132713909,
+     "depolarizing_param": 0.0006210842265427818,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0003105421132713909,
+     "depolarizing_param": 0.0006210842265427818,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "22": {
+   "readout": {
+    "p_meas1_given_prep0": 0.029296875,
+    "p_meas0_given_prep1": 0.01611328125,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.970703125,
+      0.029296875
+     ],
+     [
+      0.01611328125,
+      0.98388671875
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 352764.9082282366,
+   "T2_ns": 247767.77163596195,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00011269029313020176,
+     "depolarizing_param": 0.00022538058626040352,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00011269029313020176,
+     "depolarizing_param": 0.00022538058626040352,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00011269029313020176,
+     "depolarizing_param": 0.00022538058626040352,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "23": {
+   "readout": {
+    "p_meas1_given_prep0": 0.017578125,
+    "p_meas0_given_prep1": 0.017578125,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.982421875,
+      0.017578125
+     ],
+     [
+      0.017578125,
+      0.982421875
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 110590.51310535338,
+   "T2_ns": 17823.362341870026,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.000594019606317089,
+     "depolarizing_param": 0.001188039212634178,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.000594019606317089,
+     "depolarizing_param": 0.001188039212634178,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.000594019606317089,
+     "depolarizing_param": 0.001188039212634178,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "24": {
+   "readout": {
+    "p_meas1_given_prep0": 0.03076171875,
+    "p_meas0_given_prep1": 0.03125,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.96923828125,
+      0.03076171875
+     ],
+     [
+      0.03125,
+      0.96875
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 288294.24378555774,
+   "T2_ns": 15119.68364381515,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0003600542613605316,
+     "depolarizing_param": 0.0007201085227210632,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0003600542613605316,
+     "depolarizing_param": 0.0007201085227210632,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0003600542613605316,
+     "depolarizing_param": 0.0007201085227210632,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "25": {
+   "readout": {
+    "p_meas1_given_prep0": 0.0263671875,
+    "p_meas0_given_prep1": 0.01318359375,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.9736328125,
+      0.0263671875
+     ],
+     [
+      0.01318359375,
+      0.98681640625
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 315997.8307370036,
+   "T2_ns": 337930.89277776855,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00021203419628435183,
+     "depolarizing_param": 0.00042406839256870367,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00021203419628435183,
+     "depolarizing_param": 0.00042406839256870367,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00021203419628435183,
+     "depolarizing_param": 0.00042406839256870367,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "26": {
+   "readout": {
+    "p_meas1_given_prep0": 0.0068359375,
+    "p_meas0_given_prep1": 0.009765625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.9931640625,
+      0.0068359375
+     ],
+     [
+      0.009765625,
+      0.990234375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 345776.5835667843,
+   "T2_ns": 107616.06093068156,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0001767200816354453,
+     "depolarizing_param": 0.0003534401632708906,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0001767200816354453,
+     "depolarizing_param": 0.0003534401632708906,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0001767200816354453,
+     "depolarizing_param": 0.0003534401632708906,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "27": {
+   "readout": {
+    "p_meas1_given_prep0": 0.0146484375,
+    "p_meas0_given_prep1": 0.0166015625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.9853515625,
+      0.0146484375
+     ],
+     [
+      0.0166015625,
+      0.9833984375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 231676.82846606267,
+   "T2_ns": 106379.6115182858,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0021925943343456228,
+     "depolarizing_param": 0.0043851886686912455,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0021925943343456228,
+     "depolarizing_param": 0.0043851886686912455,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0021925943343456228,
+     "depolarizing_param": 0.0043851886686912455,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "28": {
+   "readout": {
+    "p_meas1_given_prep0": 0.05419921875,
+    "p_meas0_given_prep1": 0.046875,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.94580078125,
+      0.05419921875
+     ],
+     [
+      0.046875,
+      0.953125
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 222177.43196100194,
+   "T2_ns": 63735.91943262922,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0008904928972696393,
+     "depolarizing_param": 0.0017809857945392787,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0008904928972696393,
+     "depolarizing_param": 0.0017809857945392787,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0008904928972696393,
+     "depolarizing_param": 0.0017809857945392787,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "29": {
+   "readout": {
+    "p_meas1_given_prep0": 0.00927734375,
+    "p_meas0_given_prep1": 0.015625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.99072265625,
+      0.00927734375
+     ],
+     [
+      0.015625,
+      0.984375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 365196.1901421862,
+   "T2_ns": 152496.56047597594,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00020242161652090184,
+     "depolarizing_param": 0.0004048432330418037,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00020242161652090184,
+     "depolarizing_param": 0.0004048432330418037,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00020242161652090184,
+     "depolarizing_param": 0.0004048432330418037,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "30": {
+   "readout": {
+    "p_meas1_given_prep0": 0.00244140625,
+    "p_meas0_given_prep1": 0.01025390625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.99755859375,
+      0.00244140625
+     ],
+     [
+      0.01025390625,
+      0.98974609375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 402274.6995366124,
+   "T2_ns": 357788.7552246601,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00011771088917495264,
+     "depolarizing_param": 0.0002354217783499053,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00011771088917495264,
+     "depolarizing_param": 0.0002354217783499053,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00011771088917495264,
+     "depolarizing_param": 0.0002354217783499053,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "31": {
+   "readout": {
+    "p_meas1_given_prep0": 0.0087890625,
+    "p_meas0_given_prep1": 0.0107421875,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.9912109375,
+      0.0087890625
+     ],
+     [
+      0.0107421875,
+      0.9892578125
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 158683.9588384347,
+   "T2_ns": 35715.9136935314,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0002114178242644012,
+     "depolarizing_param": 0.0004228356485288024,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0002114178242644012,
+     "depolarizing_param": 0.0004228356485288024,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0002114178242644012,
+     "depolarizing_param": 0.0004228356485288024,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "32": {
+   "readout": {
+    "p_meas1_given_prep0": 0.0283203125,
+    "p_meas0_given_prep1": 0.01904296875,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.9716796875,
+      0.0283203125
+     ],
+     [
+      0.01904296875,
+      0.98095703125
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 197761.66761218043,
+   "T2_ns": 316073.3810884517,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00022069495201786687,
+     "depolarizing_param": 0.00044138990403573374,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00022069495201786687,
+     "depolarizing_param": 0.00044138990403573374,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00022069495201786687,
+     "depolarizing_param": 0.00044138990403573374,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "33": {
+   "readout": {
+    "p_meas1_given_prep0": 0.00634765625,
+    "p_meas0_given_prep1": 0.01123046875,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.99365234375,
+      0.00634765625
+     ],
+     [
+      0.01123046875,
+      0.98876953125
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 392296.976612917,
+   "T2_ns": 337546.51143033017,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00013159209822075592,
+     "depolarizing_param": 0.00026318419644151184,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00013159209822075592,
+     "depolarizing_param": 0.00026318419644151184,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00013159209822075592,
+     "depolarizing_param": 0.00026318419644151184,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "34": {
+   "readout": {
+    "p_meas1_given_prep0": 0.1513671875,
+    "p_meas0_given_prep1": 0.0576171875,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.8486328125,
+      0.1513671875
+     ],
+     [
+      0.0576171875,
+      0.9423828125
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 138246.876538237,
+   "T2_ns": 51439.32317530155,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0008517085936717451,
+     "depolarizing_param": 0.0017034171873434902,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0008517085936717451,
+     "depolarizing_param": 0.0017034171873434902,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0008517085936717451,
+     "depolarizing_param": 0.0017034171873434902,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "35": {
+   "readout": {
+    "p_meas1_given_prep0": 0.00830078125,
+    "p_meas0_given_prep1": 0.01513671875,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.99169921875,
+      0.00830078125
+     ],
+     [
+      0.01513671875,
+      0.98486328125
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 227639.57117423374,
+   "T2_ns": 57965.74626933414,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00022714230749029018,
+     "depolarizing_param": 0.00045428461498058035,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00022714230749029018,
+     "depolarizing_param": 0.00045428461498058035,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00022714230749029018,
+     "depolarizing_param": 0.00045428461498058035,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "36": {
+   "readout": {
+    "p_meas1_given_prep0": 0.00634765625,
+    "p_meas0_given_prep1": 0.01025390625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.99365234375,
+      0.00634765625
+     ],
+     [
+      0.01025390625,
+      0.98974609375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 267208.88903818466,
+   "T2_ns": 72477.16803090526,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0002459024761069626,
+     "depolarizing_param": 0.0004918049522139252,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0002459024761069626,
+     "depolarizing_param": 0.0004918049522139252,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0002459024761069626,
+     "depolarizing_param": 0.0004918049522139252,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "37": {
+   "readout": {
+    "p_meas1_given_prep0": 0.09130859375,
+    "p_meas0_given_prep1": 0.0166015625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.90869140625,
+      0.09130859375
+     ],
+     [
+      0.0166015625,
+      0.9833984375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 340658.5237678857,
+   "T2_ns": 35175.260110951036,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0005428149815849925,
+     "depolarizing_param": 0.001085629963169985,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0005428149815849925,
+     "depolarizing_param": 0.001085629963169985,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0005428149815849925,
+     "depolarizing_param": 0.001085629963169985,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "38": {
+   "readout": {
+    "p_meas1_given_prep0": 0.05419921875,
+    "p_meas0_given_prep1": 0.03662109375,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.94580078125,
+      0.05419921875
+     ],
+     [
+      0.03662109375,
+      0.96337890625
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 483293.0068570622,
+   "T2_ns": 116182.11758654003,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00020095549932489464,
+     "depolarizing_param": 0.0004019109986497893,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00020095549932489464,
+     "depolarizing_param": 0.0004019109986497893,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00020095549932489464,
+     "depolarizing_param": 0.0004019109986497893,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "39": {
+   "readout": {
+    "p_meas1_given_prep0": 0.08056640625,
+    "p_meas0_given_prep1": 0.01904296875,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.91943359375,
+      0.08056640625
+     ],
+     [
+      0.01904296875,
+      0.98095703125
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 445654.99545460235,
+   "T2_ns": 109809.86380099015,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0001261203291847024,
+     "depolarizing_param": 0.0002522406583694048,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0001261203291847024,
+     "depolarizing_param": 0.0002522406583694048,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0001261203291847024,
+     "depolarizing_param": 0.0002522406583694048,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "40": {
+   "readout": {
+    "p_meas1_given_prep0": 0.00634765625,
+    "p_meas0_given_prep1": 0.0068359375,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.99365234375,
+      0.00634765625
+     ],
+     [
+      0.0068359375,
+      0.9931640625
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 367517.54550521204,
+   "T2_ns": 310981.6164796847,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00023176497316978732,
+     "depolarizing_param": 0.00046352994633957464,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00023176497316978732,
+     "depolarizing_param": 0.00046352994633957464,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00023176497316978732,
+     "depolarizing_param": 0.00046352994633957464,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "41": {
+   "readout": {
+    "p_meas1_given_prep0": 0.0087890625,
+    "p_meas0_given_prep1": 0.009765625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.9912109375,
+      0.0087890625
+     ],
+     [
+      0.009765625,
+      0.990234375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 249053.08533607185,
+   "T2_ns": 373430.37132405984,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00012843874137313165,
+     "depolarizing_param": 0.0002568774827462633,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00012843874137313165,
+     "depolarizing_param": 0.0002568774827462633,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00012843874137313165,
+     "depolarizing_param": 0.0002568774827462633,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "42": {
+   "readout": {
+    "p_meas1_given_prep0": 0.0302734375,
+    "p_meas0_given_prep1": 0.033203125,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.9697265625,
+      0.0302734375
+     ],
+     [
+      0.033203125,
+      0.966796875
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 277762.49947303947,
+   "T2_ns": 218161.00948427524,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0006827718792873859,
+     "depolarizing_param": 0.0013655437585747719,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0006827718792873859,
+     "depolarizing_param": 0.0013655437585747719,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0006827718792873859,
+     "depolarizing_param": 0.0013655437585747719,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "43": {
+   "readout": {
+    "p_meas1_given_prep0": 0.0087890625,
+    "p_meas0_given_prep1": 0.0087890625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.9912109375,
+      0.0087890625
+     ],
+     [
+      0.0087890625,
+      0.9912109375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 446225.1489506623,
+   "T2_ns": 165758.39177507913,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0002362269001245515,
+     "depolarizing_param": 0.000472453800249103,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0002362269001245515,
+     "depolarizing_param": 0.000472453800249103,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0002362269001245515,
+     "depolarizing_param": 0.000472453800249103,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "44": {
+   "readout": {
+    "p_meas1_given_prep0": 0.01416015625,
+    "p_meas0_given_prep1": 0.00634765625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.98583984375,
+      0.01416015625
+     ],
+     [
+      0.00634765625,
+      0.99365234375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 301305.182488882,
+   "T2_ns": 302020.3081283507,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00015238158327827525,
+     "depolarizing_param": 0.0003047631665565505,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00015238158327827525,
+     "depolarizing_param": 0.0003047631665565505,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00015238158327827525,
+     "depolarizing_param": 0.0003047631665565505,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "45": {
+   "readout": {
+    "p_meas1_given_prep0": 0.03955078125,
+    "p_meas0_given_prep1": 0.025390625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.96044921875,
+      0.03955078125
+     ],
+     [
+      0.025390625,
+      0.974609375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 418315.90961181576,
+   "T2_ns": 289158.4772164745,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0004647259988641664,
+     "depolarizing_param": 0.0009294519977283328,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0004647259988641664,
+     "depolarizing_param": 0.0009294519977283328,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0004647259988641664,
+     "depolarizing_param": 0.0009294519977283328,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "46": {
+   "readout": {
+    "p_meas1_given_prep0": 0.05859375,
+    "p_meas0_given_prep1": 0.00634765625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.94140625,
+      0.05859375
+     ],
+     [
+      0.00634765625,
+      0.99365234375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 365858.76201153646,
+   "T2_ns": 488814.89503740624,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00011930091667361597,
+     "depolarizing_param": 0.00023860183334723195,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00011930091667361597,
+     "depolarizing_param": 0.00023860183334723195,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00011930091667361597,
+     "depolarizing_param": 0.00023860183334723195,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "47": {
+   "readout": {
+    "p_meas1_given_prep0": 0.009765625,
+    "p_meas0_given_prep1": 0.01416015625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.990234375,
+      0.009765625
+     ],
+     [
+      0.01416015625,
+      0.98583984375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 278630.36072055035,
+   "T2_ns": 146180.68804296697,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0002917879748882379,
+     "depolarizing_param": 0.0005835759497764758,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0002917879748882379,
+     "depolarizing_param": 0.0005835759497764758,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0002917879748882379,
+     "depolarizing_param": 0.0005835759497764758,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "48": {
+   "readout": {
+    "p_meas1_given_prep0": 0.00927734375,
+    "p_meas0_given_prep1": 0.02880859375,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.99072265625,
+      0.00927734375
+     ],
+     [
+      0.02880859375,
+      0.97119140625
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 339950.00671850843,
+   "T2_ns": 309730.88497745025,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0005893005446308559,
+     "depolarizing_param": 0.0011786010892617118,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0005893005446308559,
+     "depolarizing_param": 0.0011786010892617118,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0005893005446308559,
+     "depolarizing_param": 0.0011786010892617118,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "49": {
+   "readout": {
+    "p_meas1_given_prep0": 0.10888671875,
+    "p_meas0_given_prep1": 0.00439453125,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.89111328125,
+      0.10888671875
+     ],
+     [
+      0.00439453125,
+      0.99560546875
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 216275.88978017564,
+   "T2_ns": 168910.13176893155,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00012135698629876248,
+     "depolarizing_param": 0.00024271397259752496,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00012135698629876248,
+     "depolarizing_param": 0.00024271397259752496,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00012135698629876248,
+     "depolarizing_param": 0.00024271397259752496,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "50": {
+   "readout": {
+    "p_meas1_given_prep0": 0.064453125,
+    "p_meas0_given_prep1": 0.00390625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.935546875,
+      0.064453125
+     ],
+     [
+      0.00390625,
+      0.99609375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 324528.80178968847,
+   "T2_ns": 198952.41211524763,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00016701255601573098,
+     "depolarizing_param": 0.00033402511203146196,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00016701255601573098,
+     "depolarizing_param": 0.00033402511203146196,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00016701255601573098,
+     "depolarizing_param": 0.00033402511203146196,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "51": {
+   "readout": {
+    "p_meas1_given_prep0": 0.00830078125,
+    "p_meas0_given_prep1": 0.00927734375,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.99169921875,
+      0.00830078125
+     ],
+     [
+      0.00927734375,
+      0.99072265625
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 367218.69058799517,
+   "T2_ns": 479763.2516130049,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0001415147193614018,
+     "depolarizing_param": 0.0002830294387228036,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0001415147193614018,
+     "depolarizing_param": 0.0002830294387228036,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0001415147193614018,
+     "depolarizing_param": 0.0002830294387228036,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "52": {
+   "readout": {
+    "p_meas1_given_prep0": 0.2626953125,
+    "p_meas0_given_prep1": 0.044921875,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.7373046875,
+      0.2626953125
+     ],
+     [
+      0.044921875,
+      0.955078125
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 106243.71349403595,
+   "T2_ns": 19676.619076876694,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0008203757199543352,
+     "depolarizing_param": 0.0016407514399086704,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0008203757199543352,
+     "depolarizing_param": 0.0016407514399086704,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0008203757199543352,
+     "depolarizing_param": 0.0016407514399086704,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "53": {
+   "readout": {
+    "p_meas1_given_prep0": 0.03466796875,
+    "p_meas0_given_prep1": 0.01806640625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.96533203125,
+      0.03466796875
+     ],
+     [
+      0.01806640625,
+      0.98193359375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 275701.6489253691,
+   "T2_ns": 400511.104407779,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0001297774674650346,
+     "depolarizing_param": 0.0002595549349300692,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0001297774674650346,
+     "depolarizing_param": 0.0002595549349300692,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0001297774674650346,
+     "depolarizing_param": 0.0002595549349300692,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "54": {
+   "readout": {
+    "p_meas1_given_prep0": 0.05859375,
+    "p_meas0_given_prep1": 0.025390625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.94140625,
+      0.05859375
+     ],
+     [
+      0.025390625,
+      0.974609375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 210168.99498644908,
+   "T2_ns": 61751.842730256234,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0001871357544165243,
+     "depolarizing_param": 0.0003742715088330486,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0001871357544165243,
+     "depolarizing_param": 0.0003742715088330486,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0001871357544165243,
+     "depolarizing_param": 0.0003742715088330486,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "55": {
+   "readout": {
+    "p_meas1_given_prep0": 0.109375,
+    "p_meas0_given_prep1": 0.01123046875,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.890625,
+      0.109375
+     ],
+     [
+      0.01123046875,
+      0.98876953125
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 332213.3476728717,
+   "T2_ns": 201396.63373902682,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00023699144868092323,
+     "depolarizing_param": 0.00047398289736184647,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00023699144868092323,
+     "depolarizing_param": 0.00047398289736184647,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00023699144868092323,
+     "depolarizing_param": 0.00047398289736184647,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "56": {
+   "readout": {
+    "p_meas1_given_prep0": 0.18994140625,
+    "p_meas0_given_prep1": 0.02880859375,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.81005859375,
+      0.18994140625
+     ],
+     [
+      0.02880859375,
+      0.97119140625
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 451412.243593321,
+   "T2_ns": 10265.106699103244,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0005648630511596824,
+     "depolarizing_param": 0.0011297261023193647,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0005648630511596824,
+     "depolarizing_param": 0.0011297261023193647,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0005648630511596824,
+     "depolarizing_param": 0.0011297261023193647,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "57": {
+   "readout": {
+    "p_meas1_given_prep0": 0.291015625,
+    "p_meas0_given_prep1": 0.1435546875,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.708984375,
+      0.291015625
+     ],
+     [
+      0.1435546875,
+      0.8564453125
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": true
+   },
+   "T1_ns": 301892.9522916314,
+   "T2_ns": 2636.993370529277,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0053679436659514745,
+     "depolarizing_param": 0.010735887331902949,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0053679436659514745,
+     "depolarizing_param": 0.010735887331902949,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0053679436659514745,
+     "depolarizing_param": 0.010735887331902949,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "58": {
+   "readout": {
+    "p_meas1_given_prep0": 0.01318359375,
+    "p_meas0_given_prep1": 0.00537109375,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.98681640625,
+      0.01318359375
+     ],
+     [
+      0.00537109375,
+      0.99462890625
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 467336.82070790086,
+   "T2_ns": 46154.85905242311,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0001871200271347546,
+     "depolarizing_param": 0.0003742400542695092,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0001871200271347546,
+     "depolarizing_param": 0.0003742400542695092,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0001871200271347546,
+     "depolarizing_param": 0.0003742400542695092,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "59": {
+   "readout": {
+    "p_meas1_given_prep0": 0.03515625,
+    "p_meas0_given_prep1": 0.015625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.96484375,
+      0.03515625
+     ],
+     [
+      0.015625,
+      0.984375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 308398.214685776,
+   "T2_ns": 320556.1005438467,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0001876745180698599,
+     "depolarizing_param": 0.0003753490361397198,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0001876745180698599,
+     "depolarizing_param": 0.0003753490361397198,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0001876745180698599,
+     "depolarizing_param": 0.0003753490361397198,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "60": {
+   "readout": {
+    "p_meas1_given_prep0": 0.0126953125,
+    "p_meas0_given_prep1": 0.00830078125,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.9873046875,
+      0.0126953125
+     ],
+     [
+      0.00830078125,
+      0.99169921875
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 447539.42292685254,
+   "T2_ns": 450960.27135091193,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00010740467460708339,
+     "depolarizing_param": 0.00021480934921416678,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00010740467460708339,
+     "depolarizing_param": 0.00021480934921416678,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00010740467460708339,
+     "depolarizing_param": 0.00021480934921416678,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "61": {
+   "readout": {
+    "p_meas1_given_prep0": 0.0556640625,
+    "p_meas0_given_prep1": 0.005859375,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.9443359375,
+      0.0556640625
+     ],
+     [
+      0.005859375,
+      0.994140625
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 299190.46816495183,
+   "T2_ns": 360313.6650367848,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00013296945013102952,
+     "depolarizing_param": 0.00026593890026205903,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00013296945013102952,
+     "depolarizing_param": 0.00026593890026205903,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00013296945013102952,
+     "depolarizing_param": 0.00026593890026205903,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "62": {
+   "readout": {
+    "p_meas1_given_prep0": 0.009765625,
+    "p_meas0_given_prep1": 0.01513671875,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.990234375,
+      0.009765625
+     ],
+     [
+      0.01513671875,
+      0.98486328125
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 300138.1687369787,
+   "T2_ns": 302074.75890252553,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.007759868622011554,
+     "depolarizing_param": 0.015519737244023108,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.007759868622011554,
+     "depolarizing_param": 0.015519737244023108,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.007759868622011554,
+     "depolarizing_param": 0.015519737244023108,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "63": {
+   "readout": {
+    "p_meas1_given_prep0": 0.05859375,
+    "p_meas0_given_prep1": 0.01513671875,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.94140625,
+      0.05859375
+     ],
+     [
+      0.01513671875,
+      0.98486328125
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 247576.78885353962,
+   "T2_ns": 128216.31827769551,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00024792803660062044,
+     "depolarizing_param": 0.0004958560732012409,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00024792803660062044,
+     "depolarizing_param": 0.0004958560732012409,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00024792803660062044,
+     "depolarizing_param": 0.0004958560732012409,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "64": {
+   "readout": {
+    "p_meas1_given_prep0": 0.33349609375,
+    "p_meas0_given_prep1": 0.07275390625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.66650390625,
+      0.33349609375
+     ],
+     [
+      0.07275390625,
+      0.92724609375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": true
+   },
+   "T1_ns": 73216.40665178644,
+   "T2_ns": 85960.90779737318,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0002265602480550732,
+     "depolarizing_param": 0.0004531204961101464,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0002265602480550732,
+     "depolarizing_param": 0.0004531204961101464,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0002265602480550732,
+     "depolarizing_param": 0.0004531204961101464,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "65": {
+   "readout": {
+    "p_meas1_given_prep0": 0.02978515625,
+    "p_meas0_given_prep1": 0.01806640625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.97021484375,
+      0.02978515625
+     ],
+     [
+      0.01806640625,
+      0.98193359375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 313963.0402148522,
+   "T2_ns": 266524.00553692336,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0002611348613445934,
+     "depolarizing_param": 0.0005222697226891868,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0002611348613445934,
+     "depolarizing_param": 0.0005222697226891868,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0002611348613445934,
+     "depolarizing_param": 0.0005222697226891868,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "66": {
+   "readout": {
+    "p_meas1_given_prep0": 0.01123046875,
+    "p_meas0_given_prep1": 0.0234375,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.98876953125,
+      0.01123046875
+     ],
+     [
+      0.0234375,
+      0.9765625
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 250700.75054831937,
+   "T2_ns": 364531.50948202045,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0004095846142476188,
+     "depolarizing_param": 0.0008191692284952376,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0004095846142476188,
+     "depolarizing_param": 0.0008191692284952376,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0004095846142476188,
+     "depolarizing_param": 0.0008191692284952376,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "67": {
+   "readout": {
+    "p_meas1_given_prep0": 0.0263671875,
+    "p_meas0_given_prep1": 0.00927734375,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.9736328125,
+      0.0263671875
+     ],
+     [
+      0.00927734375,
+      0.99072265625
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 238700.1918524563,
+   "T2_ns": 319379.8411245411,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00014204784618536884,
+     "depolarizing_param": 0.00028409569237073767,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00014204784618536884,
+     "depolarizing_param": 0.00028409569237073767,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00014204784618536884,
+     "depolarizing_param": 0.00028409569237073767,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "68": {
+   "readout": {
+    "p_meas1_given_prep0": 0.015625,
+    "p_meas0_given_prep1": 0.0107421875,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.984375,
+      0.015625
+     ],
+     [
+      0.0107421875,
+      0.9892578125
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 253824.2323010492,
+   "T2_ns": 202101.55332339523,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0003822256118949137,
+     "depolarizing_param": 0.0007644512237898274,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0003822256118949137,
+     "depolarizing_param": 0.0007644512237898274,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0003822256118949137,
+     "depolarizing_param": 0.0007644512237898274,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "69": {
+   "readout": {
+    "p_meas1_given_prep0": 0.03466796875,
+    "p_meas0_given_prep1": 0.0048828125,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.96533203125,
+      0.03466796875
+     ],
+     [
+      0.0048828125,
+      0.9951171875
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 316373.97549465316,
+   "T2_ns": 34722.0855205559,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00020239567706527756,
+     "depolarizing_param": 0.0004047913541305551,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00020239567706527756,
+     "depolarizing_param": 0.0004047913541305551,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00020239567706527756,
+     "depolarizing_param": 0.0004047913541305551,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "70": {
+   "readout": {
+    "p_meas1_given_prep0": 0.31884765625,
+    "p_meas0_given_prep1": 0.00634765625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.68115234375,
+      0.31884765625
+     ],
+     [
+      0.00634765625,
+      0.99365234375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 184671.32983030696,
+   "T2_ns": 284012.98869183427,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00014204216025414773,
+     "depolarizing_param": 0.00028408432050829545,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00014204216025414773,
+     "depolarizing_param": 0.00028408432050829545,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00014204216025414773,
+     "depolarizing_param": 0.00028408432050829545,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "71": {
+   "readout": {
+    "p_meas1_given_prep0": 0.0166015625,
+    "p_meas0_given_prep1": 0.01904296875,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.9833984375,
+      0.0166015625
+     ],
+     [
+      0.01904296875,
+      0.98095703125
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 228795.9552493884,
+   "T2_ns": 138268.46297723273,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00027123512768513876,
+     "depolarizing_param": 0.0005424702553702775,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00027123512768513876,
+     "depolarizing_param": 0.0005424702553702775,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00027123512768513876,
+     "depolarizing_param": 0.0005424702553702775,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "72": {
+   "readout": {
+    "p_meas1_given_prep0": 0.146484375,
+    "p_meas0_given_prep1": 0.0478515625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.853515625,
+      0.146484375
+     ],
+     [
+      0.0478515625,
+      0.9521484375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 245494.41270415965,
+   "T2_ns": 373078.2859094041,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00025698735103422206,
+     "depolarizing_param": 0.0005139747020684441,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00025698735103422206,
+     "depolarizing_param": 0.0005139747020684441,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00025698735103422206,
+     "depolarizing_param": 0.0005139747020684441,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "73": {
+   "readout": {
+    "p_meas1_given_prep0": 0.0068359375,
+    "p_meas0_given_prep1": 0.0068359375,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.9931640625,
+      0.0068359375
+     ],
+     [
+      0.0068359375,
+      0.9931640625
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 317810.4118510137,
+   "T2_ns": 170012.7424244177,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00018456444083305443,
+     "depolarizing_param": 0.00036912888166610886,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00018456444083305443,
+     "depolarizing_param": 0.00036912888166610886,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00018456444083305443,
+     "depolarizing_param": 0.00036912888166610886,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "74": {
+   "readout": {
+    "p_meas1_given_prep0": 0.00341796875,
+    "p_meas0_given_prep1": 0.00244140625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.99658203125,
+      0.00341796875
+     ],
+     [
+      0.00244140625,
+      0.99755859375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 181278.09195453834,
+   "T2_ns": 136598.19344785856,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00044273275615107685,
+     "depolarizing_param": 0.0008854655123021537,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00044273275615107685,
+     "depolarizing_param": 0.0008854655123021537,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00044273275615107685,
+     "depolarizing_param": 0.0008854655123021537,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "75": {
+   "readout": {
+    "p_meas1_given_prep0": 0.08251953125,
+    "p_meas0_given_prep1": 0.029296875,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.91748046875,
+      0.08251953125
+     ],
+     [
+      0.029296875,
+      0.970703125
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 460757.9371690756,
+   "T2_ns": 207064.08403831953,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00023289071900372467,
+     "depolarizing_param": 0.00046578143800744934,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00023289071900372467,
+     "depolarizing_param": 0.00046578143800744934,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00023289071900372467,
+     "depolarizing_param": 0.00046578143800744934,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "76": {
+   "readout": {
+    "p_meas1_given_prep0": 0.00732421875,
+    "p_meas0_given_prep1": 0.015625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.99267578125,
+      0.00732421875
+     ],
+     [
+      0.015625,
+      0.984375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 264258.6598249237,
+   "T2_ns": 112146.70973171433,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00021428628735981628,
+     "depolarizing_param": 0.00042857257471963256,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00021428628735981628,
+     "depolarizing_param": 0.00042857257471963256,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00021428628735981628,
+     "depolarizing_param": 0.00042857257471963256,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "77": {
+   "readout": {
+    "p_meas1_given_prep0": 0.009765625,
+    "p_meas0_given_prep1": 0.0078125,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.990234375,
+      0.009765625
+     ],
+     [
+      0.0078125,
+      0.9921875
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 271633.35271568183,
+   "T2_ns": 212667.9905748703,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0001339241301867469,
+     "depolarizing_param": 0.0002678482603734938,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0001339241301867469,
+     "depolarizing_param": 0.0002678482603734938,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0001339241301867469,
+     "depolarizing_param": 0.0002678482603734938,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "78": {
+   "readout": {
+    "p_meas1_given_prep0": 0.01806640625,
+    "p_meas0_given_prep1": 0.01611328125,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.98193359375,
+      0.01806640625
+     ],
+     [
+      0.01611328125,
+      0.98388671875
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 340085.45515959675,
+   "T2_ns": 33204.53973529866,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00015527335762747057,
+     "depolarizing_param": 0.00031054671525494114,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00015527335762747057,
+     "depolarizing_param": 0.00031054671525494114,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00015527335762747057,
+     "depolarizing_param": 0.00031054671525494114,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "79": {
+   "readout": {
+    "p_meas1_given_prep0": 0.01708984375,
+    "p_meas0_given_prep1": 0.01416015625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.98291015625,
+      0.01708984375
+     ],
+     [
+      0.01416015625,
+      0.98583984375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 230636.43632809297,
+   "T2_ns": 24196.989159075558,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.000276356696272097,
+     "depolarizing_param": 0.000552713392544194,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.000276356696272097,
+     "depolarizing_param": 0.000552713392544194,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.000276356696272097,
+     "depolarizing_param": 0.000552713392544194,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "80": {
+   "readout": {
+    "p_meas1_given_prep0": 0.01318359375,
+    "p_meas0_given_prep1": 0.0087890625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.98681640625,
+      0.01318359375
+     ],
+     [
+      0.0087890625,
+      0.9912109375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 146992.8637936869,
+   "T2_ns": 212418.01901970574,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0003117482957274284,
+     "depolarizing_param": 0.0006234965914548568,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0003117482957274284,
+     "depolarizing_param": 0.0006234965914548568,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0003117482957274284,
+     "depolarizing_param": 0.0006234965914548568,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "81": {
+   "readout": {
+    "p_meas1_given_prep0": 0.00390625,
+    "p_meas0_given_prep1": 0.00732421875,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.99609375,
+      0.00390625
+     ],
+     [
+      0.00732421875,
+      0.99267578125
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 255513.54182116038,
+   "T2_ns": 158850.44685374998,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00020537250503210836,
+     "depolarizing_param": 0.0004107450100642167,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00020537250503210836,
+     "depolarizing_param": 0.0004107450100642167,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00020537250503210836,
+     "depolarizing_param": 0.0004107450100642167,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "82": {
+   "readout": {
+    "p_meas1_given_prep0": 0.02392578125,
+    "p_meas0_given_prep1": 0.041015625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.97607421875,
+      0.02392578125
+     ],
+     [
+      0.041015625,
+      0.958984375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 201600.56627164947,
+   "T2_ns": 218604.93849848115,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.002048588883766918,
+     "depolarizing_param": 0.004097177767533836,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.002048588883766918,
+     "depolarizing_param": 0.004097177767533836,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.002048588883766918,
+     "depolarizing_param": 0.004097177767533836,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "83": {
+   "readout": {
+    "p_meas1_given_prep0": 0.033203125,
+    "p_meas0_given_prep1": 0.013671875,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.966796875,
+      0.033203125
+     ],
+     [
+      0.013671875,
+      0.986328125
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 297892.7433600404,
+   "T2_ns": 57066.40093315378,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0003003065375897769,
+     "depolarizing_param": 0.0006006130751795538,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0003003065375897769,
+     "depolarizing_param": 0.0006006130751795538,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0003003065375897769,
+     "depolarizing_param": 0.0006006130751795538,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "84": {
+   "readout": {
+    "p_meas1_given_prep0": 1.0,
+    "p_meas0_given_prep1": 0.0,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.0,
+      1.0
+     ],
+     [
+      0.0,
+      1.0
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": true
+   },
+   "T1_ns": 198894.69747965713,
+   "T2_ns": 368321.4517078221,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0006913586036289218,
+     "depolarizing_param": 0.0013827172072578436,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0006913586036289218,
+     "depolarizing_param": 0.0013827172072578436,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0006913586036289218,
+     "depolarizing_param": 0.0013827172072578436,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "85": {
+   "readout": {
+    "p_meas1_given_prep0": 0.12060546875,
+    "p_meas0_given_prep1": 0.03564453125,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.87939453125,
+      0.12060546875
+     ],
+     [
+      0.03564453125,
+      0.96435546875
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 421057.1146376437,
+   "T2_ns": 185006.4585255704,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00015745321113829025,
+     "depolarizing_param": 0.0003149064222765805,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00015745321113829025,
+     "depolarizing_param": 0.0003149064222765805,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00015745321113829025,
+     "depolarizing_param": 0.0003149064222765805,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "86": {
+   "readout": {
+    "p_meas1_given_prep0": 0.0166015625,
+    "p_meas0_given_prep1": 0.00927734375,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.9833984375,
+      0.0166015625
+     ],
+     [
+      0.00927734375,
+      0.99072265625
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 149667.41484017624,
+   "T2_ns": 138648.50313513933,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0002817941732775242,
+     "depolarizing_param": 0.0005635883465550484,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0002817941732775242,
+     "depolarizing_param": 0.0005635883465550484,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0002817941732775242,
+     "depolarizing_param": 0.0005635883465550484,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "87": {
+   "readout": {
+    "p_meas1_given_prep0": 0.0146484375,
+    "p_meas0_given_prep1": 0.01025390625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.9853515625,
+      0.0146484375
+     ],
+     [
+      0.01025390625,
+      0.98974609375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 235967.7205156871,
+   "T2_ns": 326536.9610513888,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0001303354613133223,
+     "depolarizing_param": 0.0002606709226266446,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0001303354613133223,
+     "depolarizing_param": 0.0002606709226266446,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0001303354613133223,
+     "depolarizing_param": 0.0002606709226266446,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "88": {
+   "readout": {
+    "p_meas1_given_prep0": 0.08203125,
+    "p_meas0_given_prep1": 0.00439453125,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.91796875,
+      0.08203125
+     ],
+     [
+      0.00439453125,
+      0.99560546875
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 253434.099750995,
+   "T2_ns": 99690.22075291706,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00016217324882224644,
+     "depolarizing_param": 0.0003243464976444929,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00016217324882224644,
+     "depolarizing_param": 0.0003243464976444929,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00016217324882224644,
+     "depolarizing_param": 0.0003243464976444929,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "89": {
+   "readout": {
+    "p_meas1_given_prep0": 0.02099609375,
+    "p_meas0_given_prep1": 0.01416015625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.97900390625,
+      0.02099609375
+     ],
+     [
+      0.01416015625,
+      0.98583984375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 241189.82885508577,
+   "T2_ns": 217978.83369713437,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.000871516751417471,
+     "depolarizing_param": 0.001743033502834942,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.000871516751417471,
+     "depolarizing_param": 0.001743033502834942,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.000871516751417471,
+     "depolarizing_param": 0.001743033502834942,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "90": {
+   "readout": {
+    "p_meas1_given_prep0": 0.01416015625,
+    "p_meas0_given_prep1": 0.00634765625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.98583984375,
+      0.01416015625
+     ],
+     [
+      0.00634765625,
+      0.99365234375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 304522.88713877246,
+   "T2_ns": 221702.45689980942,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0006223842396446286,
+     "depolarizing_param": 0.0012447684792892572,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0006223842396446286,
+     "depolarizing_param": 0.0012447684792892572,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0006223842396446286,
+     "depolarizing_param": 0.0012447684792892572,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "91": {
+   "readout": {
+    "p_meas1_given_prep0": 0.0029296875,
+    "p_meas0_given_prep1": 0.0361328125,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.9970703125,
+      0.0029296875
+     ],
+     [
+      0.0361328125,
+      0.9638671875
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 342980.9504279625,
+   "T2_ns": 319177.83012489806,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0001323928080257505,
+     "depolarizing_param": 0.000264785616051501,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0001323928080257505,
+     "depolarizing_param": 0.000264785616051501,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0001323928080257505,
+     "depolarizing_param": 0.000264785616051501,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "92": {
+   "readout": {
+    "p_meas1_given_prep0": 0.0126953125,
+    "p_meas0_given_prep1": 0.66845703125,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.9873046875,
+      0.0126953125
+     ],
+     [
+      0.66845703125,
+      0.33154296875
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": true
+   },
+   "T1_ns": 232173.91335805084,
+   "T2_ns": 402656.81103532814,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.000137709864299723,
+     "depolarizing_param": 0.000275419728599446,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.000137709864299723,
+     "depolarizing_param": 0.000275419728599446,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.000137709864299723,
+     "depolarizing_param": 0.000275419728599446,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "93": {
+   "readout": {
+    "p_meas1_given_prep0": 0.00732421875,
+    "p_meas0_given_prep1": 0.01220703125,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.99267578125,
+      0.00732421875
+     ],
+     [
+      0.01220703125,
+      0.98779296875
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 287816.0491934245,
+   "T2_ns": 42356.94986153188,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0005723236039365926,
+     "depolarizing_param": 0.0011446472078731852,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0005723236039365926,
+     "depolarizing_param": 0.0011446472078731852,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0005723236039365926,
+     "depolarizing_param": 0.0011446472078731852,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "94": {
+   "readout": {
+    "p_meas1_given_prep0": 0.01123046875,
+    "p_meas0_given_prep1": 0.00732421875,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.98876953125,
+      0.01123046875
+     ],
+     [
+      0.00732421875,
+      0.99267578125
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 226348.79072995664,
+   "T2_ns": 269594.4163951351,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00017818024677744226,
+     "depolarizing_param": 0.0003563604935548845,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00017818024677744226,
+     "depolarizing_param": 0.0003563604935548845,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00017818024677744226,
+     "depolarizing_param": 0.0003563604935548845,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "95": {
+   "readout": {
+    "p_meas1_given_prep0": 0.0068359375,
+    "p_meas0_given_prep1": 0.01416015625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.9931640625,
+      0.0068359375
+     ],
+     [
+      0.01416015625,
+      0.98583984375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 288090.61051746114,
+   "T2_ns": 101437.80925242761,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0006782112681808525,
+     "depolarizing_param": 0.001356422536361705,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0006782112681808525,
+     "depolarizing_param": 0.001356422536361705,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0006782112681808525,
+     "depolarizing_param": 0.001356422536361705,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "96": {
+   "readout": {
+    "p_meas1_given_prep0": 0.1787109375,
+    "p_meas0_given_prep1": 0.01904296875,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.8212890625,
+      0.1787109375
+     ],
+     [
+      0.01904296875,
+      0.98095703125
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 226696.75028103645,
+   "T2_ns": 159031.24061400263,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0007698455416883917,
+     "depolarizing_param": 0.0015396910833767835,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0007698455416883917,
+     "depolarizing_param": 0.0015396910833767835,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0007698455416883917,
+     "depolarizing_param": 0.0015396910833767835,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "97": {
+   "readout": {
+    "p_meas1_given_prep0": 0.029296875,
+    "p_meas0_given_prep1": 0.0126953125,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.970703125,
+      0.029296875
+     ],
+     [
+      0.0126953125,
+      0.9873046875
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 241214.7660588001,
+   "T2_ns": 89333.37868163575,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0005399445396588898,
+     "depolarizing_param": 0.0010798890793177797,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0005399445396588898,
+     "depolarizing_param": 0.0010798890793177797,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0005399445396588898,
+     "depolarizing_param": 0.0010798890793177797,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "98": {
+   "readout": {
+    "p_meas1_given_prep0": 0.0380859375,
+    "p_meas0_given_prep1": 0.01123046875,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.9619140625,
+      0.0380859375
+     ],
+     [
+      0.01123046875,
+      0.98876953125
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 254928.39642326397,
+   "T2_ns": 361117.10839392303,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00012824077512450587,
+     "depolarizing_param": 0.00025648155024901175,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00012824077512450587,
+     "depolarizing_param": 0.00025648155024901175,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00012824077512450587,
+     "depolarizing_param": 0.00025648155024901175,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "99": {
+   "readout": {
+    "p_meas1_given_prep0": 0.01611328125,
+    "p_meas0_given_prep1": 0.01513671875,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.98388671875,
+      0.01611328125
+     ],
+     [
+      0.01513671875,
+      0.98486328125
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 229019.90079588795,
+   "T2_ns": 176884.03831577214,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.000270425857145486,
+     "depolarizing_param": 0.000540851714290972,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.000270425857145486,
+     "depolarizing_param": 0.000540851714290972,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.000270425857145486,
+     "depolarizing_param": 0.000540851714290972,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "100": {
+   "readout": {
+    "p_meas1_given_prep0": 0.01806640625,
+    "p_meas0_given_prep1": 0.0087890625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.98193359375,
+      0.01806640625
+     ],
+     [
+      0.0087890625,
+      0.9912109375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 132529.53230862785,
+   "T2_ns": 212827.97721972052,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.000288893387549074,
+     "depolarizing_param": 0.000577786775098148,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.000288893387549074,
+     "depolarizing_param": 0.000577786775098148,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.000288893387549074,
+     "depolarizing_param": 0.000577786775098148,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "101": {
+   "readout": {
+    "p_meas1_given_prep0": 0.0048828125,
+    "p_meas0_given_prep1": 0.00244140625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.9951171875,
+      0.0048828125
+     ],
+     [
+      0.00244140625,
+      0.99755859375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 258555.0554739405,
+   "T2_ns": 70632.21921579745,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0002780503867993719,
+     "depolarizing_param": 0.0005561007735987438,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0002780503867993719,
+     "depolarizing_param": 0.0005561007735987438,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0002780503867993719,
+     "depolarizing_param": 0.0005561007735987438,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "102": {
+   "readout": {
+    "p_meas1_given_prep0": 0.06884765625,
+    "p_meas0_given_prep1": 0.0517578125,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.93115234375,
+      0.06884765625
+     ],
+     [
+      0.0517578125,
+      0.9482421875
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 206431.0861537035,
+   "T2_ns": 107630.10982137453,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00020317736805894356,
+     "depolarizing_param": 0.0004063547361178871,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00020317736805894356,
+     "depolarizing_param": 0.0004063547361178871,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00020317736805894356,
+     "depolarizing_param": 0.0004063547361178871,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "103": {
+   "readout": {
+    "p_meas1_given_prep0": 0.0087890625,
+    "p_meas0_given_prep1": 0.0087890625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.9912109375,
+      0.0087890625
+     ],
+     [
+      0.0087890625,
+      0.9912109375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 298945.4653566831,
+   "T2_ns": 215430.14060308703,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00015773837696022203,
+     "depolarizing_param": 0.00031547675392044406,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00015773837696022203,
+     "depolarizing_param": 0.00031547675392044406,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00015773837696022203,
+     "depolarizing_param": 0.00031547675392044406,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "104": {
+   "readout": {
+    "p_meas1_given_prep0": 0.00341796875,
+    "p_meas0_given_prep1": 0.00390625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.99658203125,
+      0.00341796875
+     ],
+     [
+      0.00390625,
+      0.99609375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 273988.59345376125,
+   "T2_ns": 341731.25246459665,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0002675706567666892,
+     "depolarizing_param": 0.0005351413135333785,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0002675706567666892,
+     "depolarizing_param": 0.0005351413135333785,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0002675706567666892,
+     "depolarizing_param": 0.0005351413135333785,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "105": {
+   "readout": {
+    "p_meas1_given_prep0": 0.013671875,
+    "p_meas0_given_prep1": 0.00830078125,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.986328125,
+      0.013671875
+     ],
+     [
+      0.00830078125,
+      0.99169921875
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 295611.34575355134,
+   "T2_ns": 27133.052989838605,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00012428359295803477,
+     "depolarizing_param": 0.00024856718591606953,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00012428359295803477,
+     "depolarizing_param": 0.00024856718591606953,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00012428359295803477,
+     "depolarizing_param": 0.00024856718591606953,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "106": {
+   "readout": {
+    "p_meas1_given_prep0": 0.00830078125,
+    "p_meas0_given_prep1": 0.0166015625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.99169921875,
+      0.00830078125
+     ],
+     [
+      0.0166015625,
+      0.9833984375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 438014.977947337,
+   "T2_ns": 359309.66164103977,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.000172963661842525,
+     "depolarizing_param": 0.00034592732368505,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.000172963661842525,
+     "depolarizing_param": 0.00034592732368505,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.000172963661842525,
+     "depolarizing_param": 0.00034592732368505,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "107": {
+   "readout": {
+    "p_meas1_given_prep0": 0.03857421875,
+    "p_meas0_given_prep1": 0.01318359375,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.96142578125,
+      0.03857421875
+     ],
+     [
+      0.01318359375,
+      0.98681640625
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 210719.11926522036,
+   "T2_ns": 97915.20752855389,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0006976879165323443,
+     "depolarizing_param": 0.0013953758330646885,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0006976879165323443,
+     "depolarizing_param": 0.0013953758330646885,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0006976879165323443,
+     "depolarizing_param": 0.0013953758330646885,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "108": {
+   "readout": {
+    "p_meas1_given_prep0": 0.01025390625,
+    "p_meas0_given_prep1": 0.009765625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.98974609375,
+      0.01025390625
+     ],
+     [
+      0.009765625,
+      0.990234375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 163106.36822987974,
+   "T2_ns": 243032.1885631745,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0002007832185784849,
+     "depolarizing_param": 0.0004015664371569698,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0002007832185784849,
+     "depolarizing_param": 0.0004015664371569698,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0002007832185784849,
+     "depolarizing_param": 0.0004015664371569698,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "109": {
+   "readout": {
+    "p_meas1_given_prep0": 0.02392578125,
+    "p_meas0_given_prep1": 0.03564453125,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.97607421875,
+      0.02392578125
+     ],
+     [
+      0.03564453125,
+      0.96435546875
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 305295.4449938729,
+   "T2_ns": 361408.8298447686,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0006973167447307087,
+     "depolarizing_param": 0.0013946334894614173,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0006973167447307087,
+     "depolarizing_param": 0.0013946334894614173,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0006973167447307087,
+     "depolarizing_param": 0.0013946334894614173,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "110": {
+   "readout": {
+    "p_meas1_given_prep0": 0.00634765625,
+    "p_meas0_given_prep1": 0.00830078125,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.99365234375,
+      0.00634765625
+     ],
+     [
+      0.00830078125,
+      0.99169921875
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 364363.91334011406,
+   "T2_ns": 389670.47459015186,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0001980452977154803,
+     "depolarizing_param": 0.0003960905954309606,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0001980452977154803,
+     "depolarizing_param": 0.0003960905954309606,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0001980452977154803,
+     "depolarizing_param": 0.0003960905954309606,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "111": {
+   "readout": {
+    "p_meas1_given_prep0": 0.083984375,
+    "p_meas0_given_prep1": 0.00732421875,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.916015625,
+      0.083984375
+     ],
+     [
+      0.00732421875,
+      0.99267578125
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 167711.3623002763,
+   "T2_ns": 93956.11465499476,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00033336773972468005,
+     "depolarizing_param": 0.0006667354794493601,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00033336773972468005,
+     "depolarizing_param": 0.0006667354794493601,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00033336773972468005,
+     "depolarizing_param": 0.0006667354794493601,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "112": {
+   "readout": {
+    "p_meas1_given_prep0": 0.02978515625,
+    "p_meas0_given_prep1": 0.0146484375,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.97021484375,
+      0.02978515625
+     ],
+     [
+      0.0146484375,
+      0.9853515625
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 358004.0221565464,
+   "T2_ns": 97677.8749590005,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00016480722809048755,
+     "depolarizing_param": 0.0003296144561809751,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00016480722809048755,
+     "depolarizing_param": 0.0003296144561809751,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00016480722809048755,
+     "depolarizing_param": 0.0003296144561809751,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "113": {
+   "readout": {
+    "p_meas1_given_prep0": 0.00244140625,
+    "p_meas0_given_prep1": 0.00537109375,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.99755859375,
+      0.00244140625
+     ],
+     [
+      0.00537109375,
+      0.99462890625
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 315539.5274002463,
+   "T2_ns": 69355.94380720395,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00016034726559378373,
+     "depolarizing_param": 0.00032069453118756746,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00016034726559378373,
+     "depolarizing_param": 0.00032069453118756746,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00016034726559378373,
+     "depolarizing_param": 0.00032069453118756746,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "114": {
+   "readout": {
+    "p_meas1_given_prep0": 0.0205078125,
+    "p_meas0_given_prep1": 0.01025390625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.9794921875,
+      0.0205078125
+     ],
+     [
+      0.01025390625,
+      0.98974609375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 175833.68566998246,
+   "T2_ns": 252983.52386754568,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00018993013113279193,
+     "depolarizing_param": 0.00037986026226558386,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00018993013113279193,
+     "depolarizing_param": 0.00037986026226558386,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00018993013113279193,
+     "depolarizing_param": 0.00037986026226558386,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "115": {
+   "readout": {
+    "p_meas1_given_prep0": 0.01025390625,
+    "p_meas0_given_prep1": 0.0146484375,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.98974609375,
+      0.01025390625
+     ],
+     [
+      0.0146484375,
+      0.9853515625
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 276914.9018279107,
+   "T2_ns": 225678.2879639392,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.013329569006882301,
+     "depolarizing_param": 0.026659138013764603,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.013329569006882301,
+     "depolarizing_param": 0.026659138013764603,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.013329569006882301,
+     "depolarizing_param": 0.026659138013764603,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "116": {
+   "readout": {
+    "p_meas1_given_prep0": 0.0146484375,
+    "p_meas0_given_prep1": 0.00732421875,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.9853515625,
+      0.0146484375
+     ],
+     [
+      0.00732421875,
+      0.99267578125
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 224632.27994943663,
+   "T2_ns": 300482.5299786207,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00018678336874514468,
+     "depolarizing_param": 0.00037356673749028936,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00018678336874514468,
+     "depolarizing_param": 0.00037356673749028936,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00018678336874514468,
+     "depolarizing_param": 0.00037356673749028936,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "117": {
+   "readout": {
+    "p_meas1_given_prep0": 0.05224609375,
+    "p_meas0_given_prep1": 0.00927734375,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.94775390625,
+      0.05224609375
+     ],
+     [
+      0.00927734375,
+      0.99072265625
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 228442.2522365641,
+   "T2_ns": 167309.2962661168,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00038178124359399614,
+     "depolarizing_param": 0.0007635624871879923,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00038178124359399614,
+     "depolarizing_param": 0.0007635624871879923,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00038178124359399614,
+     "depolarizing_param": 0.0007635624871879923,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "118": {
+   "readout": {
+    "p_meas1_given_prep0": 0.01708984375,
+    "p_meas0_given_prep1": 0.0078125,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.98291015625,
+      0.01708984375
+     ],
+     [
+      0.0078125,
+      0.9921875
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 264313.40590532654,
+   "T2_ns": 334087.2633562487,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00026266286302247546,
+     "depolarizing_param": 0.0005253257260449509,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00026266286302247546,
+     "depolarizing_param": 0.0005253257260449509,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00026266286302247546,
+     "depolarizing_param": 0.0005253257260449509,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "119": {
+   "readout": {
+    "p_meas1_given_prep0": 0.009765625,
+    "p_meas0_given_prep1": 0.01318359375,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.990234375,
+      0.009765625
+     ],
+     [
+      0.01318359375,
+      0.98681640625
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 209920.6484160304,
+   "T2_ns": 171486.01771900323,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0003741631117358818,
+     "depolarizing_param": 0.0007483262234717636,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0003741631117358818,
+     "depolarizing_param": 0.0007483262234717636,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0003741631117358818,
+     "depolarizing_param": 0.0007483262234717636,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "120": {
+   "readout": {
+    "p_meas1_given_prep0": 0.015625,
+    "p_meas0_given_prep1": 0.009765625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.984375,
+      0.015625
+     ],
+     [
+      0.009765625,
+      0.990234375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 280492.74353194097,
+   "T2_ns": 269859.1503659144,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00012097271880403888,
+     "depolarizing_param": 0.00024194543760807776,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00012097271880403888,
+     "depolarizing_param": 0.00024194543760807776,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00012097271880403888,
+     "depolarizing_param": 0.00024194543760807776,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "121": {
+   "readout": {
+    "p_meas1_given_prep0": 0.0341796875,
+    "p_meas0_given_prep1": 0.0087890625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.9658203125,
+      0.0341796875
+     ],
+     [
+      0.0087890625,
+      0.9912109375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 246641.88508905412,
+   "T2_ns": 15659.078594829989,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00021679631697838473,
+     "depolarizing_param": 0.00043359263395676946,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00021679631697838473,
+     "depolarizing_param": 0.00043359263395676946,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00021679631697838473,
+     "depolarizing_param": 0.00043359263395676946,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "122": {
+   "readout": {
+    "p_meas1_given_prep0": 0.00439453125,
+    "p_meas0_given_prep1": 0.0107421875,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.99560546875,
+      0.00439453125
+     ],
+     [
+      0.0107421875,
+      0.9892578125
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 353034.40555327525,
+   "T2_ns": 305129.33225133223,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0003550953648918913,
+     "depolarizing_param": 0.0007101907297837826,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0003550953648918913,
+     "depolarizing_param": 0.0007101907297837826,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0003550953648918913,
+     "depolarizing_param": 0.0007101907297837826,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "123": {
+   "readout": {
+    "p_meas1_given_prep0": 0.00537109375,
+    "p_meas0_given_prep1": 0.01025390625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.99462890625,
+      0.00537109375
+     ],
+     [
+      0.01025390625,
+      0.98974609375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 251823.59828750655,
+   "T2_ns": 301029.5856641084,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0001640187525252903,
+     "depolarizing_param": 0.0003280375050505806,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0001640187525252903,
+     "depolarizing_param": 0.0003280375050505806,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0001640187525252903,
+     "depolarizing_param": 0.0003280375050505806,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "124": {
+   "readout": {
+    "p_meas1_given_prep0": 0.00439453125,
+    "p_meas0_given_prep1": 0.00390625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.99560546875,
+      0.00439453125
+     ],
+     [
+      0.00390625,
+      0.99609375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 278419.7208454413,
+   "T2_ns": 332106.03283379326,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00015961592501764914,
+     "depolarizing_param": 0.0003192318500352983,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00015961592501764914,
+     "depolarizing_param": 0.0003192318500352983,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00015961592501764914,
+     "depolarizing_param": 0.0003192318500352983,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "125": {
+   "readout": {
+    "p_meas1_given_prep0": 0.00537109375,
+    "p_meas0_given_prep1": 0.01025390625,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.99462890625,
+      0.00537109375
+     ],
+     [
+      0.01025390625,
+      0.98974609375
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 239280.33542071583,
+   "T2_ns": 63375.55301919867,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.00018507327806937748,
+     "depolarizing_param": 0.00037014655613875496,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.00018507327806937748,
+     "depolarizing_param": 0.00037014655613875496,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.00018507327806937748,
+     "depolarizing_param": 0.00037014655613875496,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  },
+  "126": {
+   "readout": {
+    "p_meas1_given_prep0": 0.02490234375,
+    "p_meas0_given_prep1": 0.0146484375,
+    "matrix_rows_prep0_prep1": [
+     [
+      0.97509765625,
+      0.02490234375
+     ],
+     [
+      0.0146484375,
+      0.9853515625
+     ]
+    ],
+    "readout_length_ns": 1216.0,
+    "flagged": false
+   },
+   "T1_ns": 261818.1514271377,
+   "T2_ns": 108798.03081319515,
+   "T2_le_2T1": true,
+   "one_qubit_gates": {
+    "sx": {
+     "gate_error": 0.0001562221983174209,
+     "depolarizing_param": 0.0003124443966348418,
+     "duration_ns": 56.888888888888886
+    },
+    "x": {
+     "gate_error": 0.0001562221983174209,
+     "depolarizing_param": 0.0003124443966348418,
+     "duration_ns": 56.888888888888886
+    },
+    "id": {
+     "gate_error": 0.0001562221983174209,
+     "depolarizing_param": 0.0003124443966348418,
+     "duration_ns": 56.888888888888886
+    }
+   },
+   "rz": {
+    "duration_ns": 0,
+    "note": "virtual gate, error 0"
+   }
+  }
+ },
+ "ecr_gates": {
+  "1|0": {
+   "gate_error": 0.007494257741828603,
+   "depolarizing_param": 0.00999234365577147,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "1|2": {
+   "gate_error": 0.00878800548814962,
+   "depolarizing_param": 0.01171734065086616,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "3|2": {
+   "gate_error": 0.008694694119090962,
+   "depolarizing_param": 0.011592925492121283,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "4|3": {
+   "gate_error": 0.006986008619663198,
+   "depolarizing_param": 0.00931467815955093,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "4|15": {
+   "gate_error": 0.007083786253391899,
+   "depolarizing_param": 0.009445048337855866,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "5|4": {
+   "gate_error": 0.010012484974233293,
+   "depolarizing_param": 0.01334997996564439,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "6|5": {
+   "gate_error": 1.0,
+   "depolarizing_param": null,
+   "duration_ns": 533.3333333333333,
+   "usable": false,
+   "flagged": true
+  },
+  "7|6": {
+   "gate_error": 1.0,
+   "depolarizing_param": null,
+   "duration_ns": 533.3333333333333,
+   "usable": false,
+   "flagged": true
+  },
+  "7|8": {
+   "gate_error": 0.010482138289691134,
+   "depolarizing_param": 0.013976184386254845,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "8|9": {
+   "gate_error": 1.0,
+   "depolarizing_param": null,
+   "duration_ns": 533.3333333333333,
+   "usable": false,
+   "flagged": true
+  },
+  "10|9": {
+   "gate_error": 0.11735762347185197,
+   "depolarizing_param": 0.15647683129580262,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "10|11": {
+   "gate_error": 0.005452230453107276,
+   "depolarizing_param": 0.007269640604143035,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "11|12": {
+   "gate_error": 0.005302451341969938,
+   "depolarizing_param": 0.0070699351226265845,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "12|13": {
+   "gate_error": 0.007890752466066075,
+   "depolarizing_param": 0.010521003288088101,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "14|0": {
+   "gate_error": 0.007844541922166715,
+   "depolarizing_param": 0.010459389229555619,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "14|18": {
+   "gate_error": 0.008684042395406766,
+   "depolarizing_param": 0.011578723193875687,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "16|8": {
+   "gate_error": 1.0,
+   "depolarizing_param": null,
+   "duration_ns": 533.3333333333333,
+   "usable": false,
+   "flagged": true
+  },
+  "17|12": {
+   "gate_error": 0.004242767028708239,
+   "depolarizing_param": 0.0056570227049443185,
+   "duration_ns": 590.2222222222222,
+   "usable": true,
+   "flagged": false
+  },
+  "17|30": {
+   "gate_error": 0.003644678873272744,
+   "depolarizing_param": 0.004859571831030325,
+   "duration_ns": 590.2222222222222,
+   "usable": true,
+   "flagged": false
+  },
+  "18|19": {
+   "gate_error": 0.01586635634658362,
+   "depolarizing_param": 0.021155141795444827,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "19|20": {
+   "gate_error": 0.004246257563143285,
+   "depolarizing_param": 0.005661676750857714,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "20|33": {
+   "gate_error": 0.006473176599650965,
+   "depolarizing_param": 0.008630902132867954,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "21|20": {
+   "gate_error": 0.009819558723137167,
+   "depolarizing_param": 0.01309274496418289,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "21|22": {
+   "gate_error": 0.009597768027566289,
+   "depolarizing_param": 0.012797024036755053,
+   "duration_ns": 803.5555555555555,
+   "usable": true,
+   "flagged": false
+  },
+  "22|15": {
+   "gate_error": 0.0035879437665800595,
+   "depolarizing_param": 0.004783925022106746,
+   "duration_ns": 590.2222222222222,
+   "usable": true,
+   "flagged": false
+  },
+  "23|22": {
+   "gate_error": 0.01264413227616501,
+   "depolarizing_param": 0.01685884303488668,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "23|24": {
+   "gate_error": 0.01994202941922424,
+   "depolarizing_param": 0.02658937255896565,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "25|24": {
+   "gate_error": 0.008044963004075922,
+   "depolarizing_param": 0.010726617338767896,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "26|16": {
+   "gate_error": 0.019673884817254017,
+   "depolarizing_param": 0.026231846423005356,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "26|25": {
+   "gate_error": 0.0045228296543243784,
+   "depolarizing_param": 0.006030439539099171,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "26|27": {
+   "gate_error": 0.017129347475543177,
+   "depolarizing_param": 0.022839129967390903,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "28|27": {
+   "gate_error": 0.024145723386242213,
+   "depolarizing_param": 0.03219429784832295,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "29|28": {
+   "gate_error": 0.009558194919857044,
+   "depolarizing_param": 0.012744259893142726,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "29|30": {
+   "gate_error": 0.006250223872224014,
+   "depolarizing_param": 0.008333631829632019,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "31|30": {
+   "gate_error": 0.010934778799582434,
+   "depolarizing_param": 0.014579705066109913,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "31|32": {
+   "gate_error": 0.005481076764260462,
+   "depolarizing_param": 0.007308102352347283,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "32|36": {
+   "gate_error": 0.005800345692866693,
+   "depolarizing_param": 0.007733794257155591,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "33|39": {
+   "gate_error": 0.005484380240547981,
+   "depolarizing_param": 0.007312506987397309,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "34|24": {
+   "gate_error": 0.013510379588167087,
+   "depolarizing_param": 0.01801383945088945,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "35|28": {
+   "gate_error": 0.01016786934410241,
+   "depolarizing_param": 0.013557159125469878,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "35|47": {
+   "gate_error": 0.0074491162341221995,
+   "depolarizing_param": 0.0099321549788296,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "36|51": {
+   "gate_error": 0.005248464037138467,
+   "depolarizing_param": 0.006997952049517957,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "37|38": {
+   "gate_error": 0.013161589746369717,
+   "depolarizing_param": 0.017548786328492955,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "38|39": {
+   "gate_error": 0.0075004597922939675,
+   "depolarizing_param": 0.010000613056391957,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "40|39": {
+   "gate_error": 0.004625074547017494,
+   "depolarizing_param": 0.006166766062689992,
+   "duration_ns": 590.2222222222222,
+   "usable": true,
+   "flagged": false
+  },
+  "41|40": {
+   "gate_error": 0.007986948615168243,
+   "depolarizing_param": 0.010649264820224325,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "41|53": {
+   "gate_error": 0.004250114332826405,
+   "depolarizing_param": 0.005666819110435206,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "42|41": {
+   "gate_error": 0.01080346065267418,
+   "depolarizing_param": 0.014404614203565572,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "43|34": {
+   "gate_error": 0.012524098684695284,
+   "depolarizing_param": 0.016698798246260377,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "43|42": {
+   "gate_error": 0.01196664015782678,
+   "depolarizing_param": 0.015955520210435708,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "43|44": {
+   "gate_error": 0.004798048658298748,
+   "depolarizing_param": 0.006397398211064997,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "45|44": {
+   "gate_error": 0.0094729906641004,
+   "depolarizing_param": 0.012630654218800533,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "45|46": {
+   "gate_error": 0.023940844660705507,
+   "depolarizing_param": 0.03192112621427401,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "47|46": {
+   "gate_error": 0.005852744931547638,
+   "depolarizing_param": 0.007803659908730183,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "47|48": {
+   "gate_error": 0.01219428314209653,
+   "depolarizing_param": 0.01625904418946204,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "49|48": {
+   "gate_error": 0.011890757711695621,
+   "depolarizing_param": 0.015854343615594162,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "49|50": {
+   "gate_error": 0.00425496734572256,
+   "depolarizing_param": 0.005673289794296747,
+   "duration_ns": 590.2222222222222,
+   "usable": true,
+   "flagged": false
+  },
+  "50|51": {
+   "gate_error": 0.007383256179020747,
+   "depolarizing_param": 0.009844341572027663,
+   "duration_ns": 341.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "52|37": {
+   "gate_error": 0.020094463804007756,
+   "depolarizing_param": 0.026792618405343676,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "53|60": {
+   "gate_error": 0.005432380911591206,
+   "depolarizing_param": 0.007243174548788274,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "54|45": {
+   "gate_error": 0.008712740088968107,
+   "depolarizing_param": 0.011616986785290809,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "55|49": {
+   "gate_error": 0.005576512033568348,
+   "depolarizing_param": 0.007435349378091131,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "56|52": {
+   "gate_error": 1.0,
+   "depolarizing_param": null,
+   "duration_ns": 881.7777777777777,
+   "usable": false,
+   "flagged": true
+  },
+  "56|57": {
+   "gate_error": 1.0,
+   "depolarizing_param": null,
+   "duration_ns": 768.0,
+   "usable": false,
+   "flagged": true
+  },
+  "57|58": {
+   "gate_error": 0.1168008787547794,
+   "depolarizing_param": 0.15573450500637254,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "59|58": {
+   "gate_error": 0.004645537844357506,
+   "depolarizing_param": 0.006194050459143341,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "59|60": {
+   "gate_error": 0.0040762133584472116,
+   "depolarizing_param": 0.005434951144596282,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "61|60": {
+   "gate_error": 0.0034699998496582896,
+   "depolarizing_param": 0.004626666466211053,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "61|62": {
+   "gate_error": 0.005928022860568705,
+   "depolarizing_param": 0.007904030480758273,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "63|62": {
+   "gate_error": 0.005560920749447196,
+   "depolarizing_param": 0.007414560999262927,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "63|64": {
+   "gate_error": 0.007061466002907524,
+   "depolarizing_param": 0.009415288003876698,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "64|54": {
+   "gate_error": 0.007470643071650518,
+   "depolarizing_param": 0.009960857428867357,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "64|65": {
+   "gate_error": 0.006002426150621132,
+   "depolarizing_param": 0.008003234867494843,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "66|65": {
+   "gate_error": 0.014919502282319308,
+   "depolarizing_param": 0.019892669709759076,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "67|66": {
+   "gate_error": 0.008708478962980826,
+   "depolarizing_param": 0.011611305283974435,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "68|55": {
+   "gate_error": 0.008617942112713162,
+   "depolarizing_param": 0.01149058948361755,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "68|67": {
+   "gate_error": 0.005994412287236572,
+   "depolarizing_param": 0.00799254971631543,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "69|68": {
+   "gate_error": 0.005298831301319917,
+   "depolarizing_param": 0.00706510840175989,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "69|70": {
+   "gate_error": 0.004948298825224351,
+   "depolarizing_param": 0.0065977317669658015,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "71|58": {
+   "gate_error": 0.007731650573851945,
+   "depolarizing_param": 0.010308867431802593,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "71|77": {
+   "gate_error": 0.006194048700752908,
+   "depolarizing_param": 0.008258731601003877,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "72|62": {
+   "gate_error": 0.00476479620045811,
+   "depolarizing_param": 0.006353061600610814,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "73|66": {
+   "gate_error": 0.030667210494451147,
+   "depolarizing_param": 0.04088961399260153,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "73|85": {
+   "gate_error": 0.005326494231310763,
+   "depolarizing_param": 0.007101992308414351,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "74|70": {
+   "gate_error": 0.004809893523418762,
+   "depolarizing_param": 0.00641319136455835,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "75|76": {
+   "gate_error": 0.00843910434012407,
+   "depolarizing_param": 0.011252139120165427,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "77|76": {
+   "gate_error": 0.007640191636875016,
+   "depolarizing_param": 0.010186922182500021,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "78|77": {
+   "gate_error": 0.005451370435517244,
+   "depolarizing_param": 0.007268493914022993,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "78|79": {
+   "gate_error": 0.006150040115171007,
+   "depolarizing_param": 0.008200053486894676,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "79|91": {
+   "gate_error": 0.008072741155098095,
+   "depolarizing_param": 0.010763654873464127,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "80|79": {
+   "gate_error": 0.007926923147774934,
+   "depolarizing_param": 0.01056923086369991,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "80|81": {
+   "gate_error": 0.006087631322382991,
+   "depolarizing_param": 0.008116841763177321,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "81|72": {
+   "gate_error": 0.008316168208496233,
+   "depolarizing_param": 0.011088224277994977,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "81|82": {
+   "gate_error": 0.01918331990734612,
+   "depolarizing_param": 0.025577759876461492,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "82|83": {
+   "gate_error": 0.01175172079924064,
+   "depolarizing_param": 0.015668961065654186,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "83|84": {
+   "gate_error": 1.0,
+   "depolarizing_param": null,
+   "duration_ns": 533.3333333333333,
+   "usable": false,
+   "flagged": true
+  },
+  "85|84": {
+   "gate_error": 1.0,
+   "depolarizing_param": null,
+   "duration_ns": 533.3333333333333,
+   "usable": false,
+   "flagged": true
+  },
+  "86|85": {
+   "gate_error": 0.0099787519455099,
+   "depolarizing_param": 0.013305002594013201,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "86|87": {
+   "gate_error": 0.007872899932032662,
+   "depolarizing_param": 0.010497199909376883,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "87|88": {
+   "gate_error": 0.00499203865736525,
+   "depolarizing_param": 0.006656051543153667,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "89|74": {
+   "gate_error": 0.008314014082141497,
+   "depolarizing_param": 0.011085352109521995,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "89|88": {
+   "gate_error": 0.01117419936357733,
+   "depolarizing_param": 0.014898932484769775,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "90|75": {
+   "gate_error": 0.024110089676432467,
+   "depolarizing_param": 0.03214678623524329,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "90|94": {
+   "gate_error": 0.007399302038085864,
+   "depolarizing_param": 0.009865736050781152,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "92|83": {
+   "gate_error": 0.0065173334076061296,
+   "depolarizing_param": 0.008689777876808172,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "92|102": {
+   "gate_error": 1.0,
+   "depolarizing_param": null,
+   "duration_ns": 533.3333333333333,
+   "usable": false,
+   "flagged": true
+  },
+  "93|87": {
+   "gate_error": 0.009034455276413444,
+   "depolarizing_param": 0.012045940368551259,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "93|106": {
+   "gate_error": 0.007018833327466167,
+   "depolarizing_param": 0.009358444436621557,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "95|94": {
+   "gate_error": 0.008055712031068363,
+   "depolarizing_param": 0.010740949374757816,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "95|96": {
+   "gate_error": 0.013084065493193742,
+   "depolarizing_param": 0.017445420657591654,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "97|96": {
+   "gate_error": 0.008750171258798511,
+   "depolarizing_param": 0.011666895011731349,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "97|98": {
+   "gate_error": 0.013125555666023414,
+   "depolarizing_param": 0.01750074088803122,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "98|91": {
+   "gate_error": 0.005956035431036122,
+   "depolarizing_param": 0.00794138057471483,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "99|98": {
+   "gate_error": 0.007279244578106581,
+   "depolarizing_param": 0.009705659437475441,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "99|100": {
+   "gate_error": 0.007850986624725387,
+   "depolarizing_param": 0.010467982166300516,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "101|100": {
+   "gate_error": 0.007666633104996878,
+   "depolarizing_param": 0.010222177473329172,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "101|102": {
+   "gate_error": 0.0068023215061160935,
+   "depolarizing_param": 0.009069762008154791,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "102|103": {
+   "gate_error": 0.006272881926972396,
+   "depolarizing_param": 0.008363842569296528,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "104|103": {
+   "gate_error": 0.004719485107099519,
+   "depolarizing_param": 0.006292646809466025,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "105|104": {
+   "gate_error": 0.005717805901890638,
+   "depolarizing_param": 0.007623741202520851,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "106|105": {
+   "gate_error": 0.006178898483879536,
+   "depolarizing_param": 0.008238531311839381,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "107|106": {
+   "gate_error": 0.00880218456405496,
+   "depolarizing_param": 0.011736246085406613,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "107|108": {
+   "gate_error": 0.009356178106295743,
+   "depolarizing_param": 0.012474904141727658,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "109|96": {
+   "gate_error": 0.008161909774489995,
+   "depolarizing_param": 0.01088254636598666,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "110|100": {
+   "gate_error": 0.006290280146423299,
+   "depolarizing_param": 0.008387040195231066,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "110|118": {
+   "gate_error": 0.006082223567653755,
+   "depolarizing_param": 0.00810963142353834,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "111|104": {
+   "gate_error": 0.00650888298658403,
+   "depolarizing_param": 0.008678510648778706,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "112|108": {
+   "gate_error": 0.005188887400167819,
+   "depolarizing_param": 0.006918516533557091,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "112|126": {
+   "gate_error": 0.004596410663873007,
+   "depolarizing_param": 0.0061285475518306765,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "113|114": {
+   "gate_error": 0.00614535042181974,
+   "depolarizing_param": 0.00819380056242632,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "114|109": {
+   "gate_error": 0.008286169744382454,
+   "depolarizing_param": 0.011048226325843272,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "114|115": {
+   "gate_error": 0.008303754578070699,
+   "depolarizing_param": 0.011071672770760932,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "116|115": {
+   "gate_error": 0.008535250992055654,
+   "depolarizing_param": 0.011380334656074206,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "117|116": {
+   "gate_error": 0.012632460381000965,
+   "depolarizing_param": 0.016843280508001286,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "117|118": {
+   "gate_error": 0.008122971041865934,
+   "depolarizing_param": 0.010830628055821245,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "119|118": {
+   "gate_error": 0.006481655817062726,
+   "depolarizing_param": 0.008642207756083634,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "119|120": {
+   "gate_error": 0.007618448431418123,
+   "depolarizing_param": 0.01015793124189083,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "120|121": {
+   "gate_error": 0.005625556337999493,
+   "depolarizing_param": 0.007500741783999325,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "121|122": {
+   "gate_error": 0.006263899696688169,
+   "depolarizing_param": 0.008351866262250892,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "122|111": {
+   "gate_error": 0.01673895679641485,
+   "depolarizing_param": 0.022318609061886468,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "123|122": {
+   "gate_error": 0.0048994450628166986,
+   "depolarizing_param": 0.006532593417088932,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "124|123": {
+   "gate_error": 0.005273522356311455,
+   "depolarizing_param": 0.007031363141748607,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "125|124": {
+   "gate_error": 0.006303480430202679,
+   "depolarizing_param": 0.008404640573603572,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  },
+  "126|125": {
+   "gate_error": 0.0046299909331848355,
+   "depolarizing_param": 0.0061733212442464476,
+   "duration_ns": 533.3333333333333,
+   "usable": true,
+   "flagged": false
+  }
+ }
+}
